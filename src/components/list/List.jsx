@@ -7,7 +7,7 @@ const List = ({ profession, excludeProfession }) => {
   const filteredPerson = people.filter((person) => {
     if (profession) return person.profession === profession;
     if (excludeProfession)
-      return person.excludeProfession !== excludeProfession;
+      return person.profession !== excludeProfession;
     return true;
   });
   return (
